@@ -1,0 +1,118 @@
+# Flutter / Dart
+.dart_tool/
+.pub/
+.packages
+/.flutter-plugins
+/.flutter-plugins-dependencies
+.flutter-plugins
+build/
+/.dart_tool/
+
+# Ignore generated Flutter assets and build outputs
+**/build/
+**/flutter_assets/
+
+# Android
+/android/.gradle/
+**/android/**/build/
+local.properties
+android/local.properties
+**/android/**/captures/
+**/android/**/app/**/*.keystore
+
+# iOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+Podfile.lock
+*.xcworkspace
+*.xcuserdata
+*.xcuserstate
+DerivedData/
+
+# macOS
+**/macos/Flutter/ephemeral/
+build/macos/
+
+# Windows
+**/windows/flutter/ephemeral/
+build/windows/
+
+# Linux
+build/linux/
+**/linux/**/cmake-build-*
+
+# CMake
+CMakeLists.txt.user
+
+# Visual Studio / Rider / IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Editor temp files
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Secrets / keys
+*.jks
+*.keystore
+*.pem
+*.p12
+
+# macOS Finder
+.Spotlight-V100
+.Trashes
+
+# Flutter plugin and packaging
+.pub-cache/
+pubspec.lock
+
+# Python backend
+# Ignore Python bytecode and caches
+**/__pycache__/
+**/*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# setuptools
+*.egg-info/
+dist/
+build/
+
+# pytest
+.pytest_cache/
+
+# SQLite DBs
+*.sqlite3
+
+# dotenv files (credentials)
+.env
+
+# Backend specific
+backend/.env
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
